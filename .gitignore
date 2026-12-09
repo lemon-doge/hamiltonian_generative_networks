@@ -1,0 +1,14 @@
+# Generated datasets, raw rollout arrays, and model checkpoints
+*.npy
+*.npz
+*.pt
+**/runs/*/training.tmp
+**/runs/*/results.tmp
+
+# Local experiment logs and caches
+**/runs/*.log
+mpl-cache/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
