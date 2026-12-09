@@ -1,0 +1,29 @@
+{
+  "protocol": {
+    "model": "own",
+    "solver": "leapfrog",
+    "seed": 0,
+    "beta": 0.001,
+    "batch": 2,
+    "device": "cuda",
+    "train_sha256": "d3f0c1e144e0aa3c8a40bc9b18bf16a5f81c997030274188331c38917ff7da42",
+    "test_sha256": "daa6091ff577cbff008ba7006f6b6fd0d2ec64f219563592ec5085c5feb1c608"
+  },
+  "steps": 2,
+  "metrics": {
+    "leapfrog": {
+      "recon_mse": 0.2268444336950779,
+      "forecast_mse": 0.22684315592050552,
+      "forecast_position_mae_px": 3.2542908787727356,
+      "energy_var_30": 3.889798592852467e-15,
+      "max_energy_drift_120": 1.9371509552001953e-07
+    },
+    "euler": {
+      "recon_mse": 0.2268444336950779,
+      "forecast_mse": 0.22684315592050552,
+      "forecast_position_mae_px": 3.254290997982025,
+      "energy_var_30": 6.62685458943527e-14,
+      "max_energy_drift_120": 3.3974647521972656e-06
+    }
+  }
+}
